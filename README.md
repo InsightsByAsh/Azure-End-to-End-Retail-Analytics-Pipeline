@@ -79,7 +79,7 @@ Fun fact: the original plan had Synapse Serverless SQL sitting between Databrick
 
 **Act 1 — Simple connection, simple code**
 
-Connecting Databricks to ADLS Gen2 looked like a five-minute job. Grab the storage account key, drop it into `spark.conf.set()`, done. Spent a solid few rounds fixing a Python f-string mistake (typed the account name's *value* inside the curly braces instead of the variable name, twice), and even managed to paste a real storage access key straight into the chat by accident. Rotated the key immediately after, lesson learned about pasting secrets anywhere.
+Connecting Databricks to ADLS Gen2 looked like a five-minute job. Grab the storage account key, drop it into `spark.conf.set()`, done. Spent a solid few rounds fixing a Python f-string mistake (typed the account name's *value* inside the curly braces instead of the variable name, twice).
 
 **Act 2 — The wall**
 
