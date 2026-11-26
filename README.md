@@ -42,7 +42,7 @@ Fun fact: the original plan had Synapse Serverless SQL sitting between Databrick
 
 [#-dataset](#-dataset)
 
-**Online Retail II** — UK-based online retailer, December 2009 to December 2011. Real transactional data with everything that makes a Data Analyst's life interesting: negative quantities, cancelled orders, missing Customer IDs, duplicate rows, and inconsistent formatting. Exactly the kind of mess that makes a Bronze → Silver → Gold pipeline actually mean something instead of being three tables with the same data copy-pasted three times.
+**Online Retail II** UK-based online retailer, December 2009 to December 2011. Real transactional data with everything that makes a Data Analyst's life interesting: negative quantities, cancelled orders, missing Customer IDs, duplicate rows, and inconsistent formatting. Exactly the kind of mess that makes a Bronze → Silver → Gold pipeline actually mean something instead of being three tables with the same data copy-pasted three times.
 
 **1,067,371 rows** in, **1,007,914 rows** out after cleaning. About 59K rows of cancelled orders, invalid quantities, and duplicates got filtered on the way through.
 
